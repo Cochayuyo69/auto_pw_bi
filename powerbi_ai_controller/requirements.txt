@@ -1,0 +1,6 @@
+openai==0.28.0
+requests>=2.25.0
+msal>=1.20.0
+customtkinter>=5.2.0
+pillow>=9.0.0
+tkinter
