@@ -1,17 +1,11 @@
-# Modern GUI Design Update Plan
+# TODO: Upload powerbi_ai_controller to GitHub
 
-## Completed Tasks
-- [ ] Analyze current design and gather requirements
-- [ ] Create detailed modernization plan
-- [ ] Get user approval for plan
-
-## Pending Tasks
-- [ ] Update color palette to Material Design-inspired scheme
-- [ ] Enhance typography (fonts, sizes, weights)
-- [ ] Add visual effects (rounded corners, shadows, gradients)
-- [ ] Modernize buttons and input fields
-- [ ] Improve chat interface (bubbles, animations, avatars)
-- [ ] Refine layout and spacing
-- [ ] Update header and footer styling
-- [ ] Test the updated design by running the app
-- [ ] Verify user interactions (hover, focus, messaging)
+- [x] Check if GitHub CLI (gh) is installed
+- [x] Install GitHub CLI if not present
+- [x] Authenticate with GitHub using gh auth login
+- [x] Navigate to powerbi_ai_controller directory
+- [x] Initialize Git repository (git init)
+- [ ] Add all files (git add .)
+- [ ] Commit files (git commit -m "Initial commit")
+- [ ] Add remote origin (git remote add origin https://github.com/Cochayuyo69/auto_pw_bi.git)
+- [ ] Push to main branch (git push -u origin main)
